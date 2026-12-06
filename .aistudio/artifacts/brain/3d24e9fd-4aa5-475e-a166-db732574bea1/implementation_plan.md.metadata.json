@@ -1,0 +1,6 @@
+{
+  "summary": "Revised design document and implementation plan updating persistence to local PostgreSQL with Drizzle ORM (cloud-migration-ready) alongside Gemini streaming, multimodal attachments, Google Search grounding citations, UI wireframes, and API contracts.",
+  "updatedAt": "2026-12-06T07:01:48.704167424Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
