@@ -2,19 +2,18 @@
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
 
-# Run and deploy your AI Studio app
+# Persoalab
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/20f5b225-d106-427f-bc4f-c2d5822a143c
+LLM studio connected to Gemini api. create your own personas (or use the pre created ones) to tailor and finetune the system prompts to your needs. Desinged and created using Google AI Studio as a prototype project to experiment with LLM integration into applications.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:**  Node.js, PostgreSQL
 
 
 1. Install dependencies:
    `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
+2.   Install [PostgreSQL](https://www.postgresql.org/download/) and make sure its up and running.
+3. Set the `GEMINI_API_KEY` and `PG*` PostgreSQL related secrets as required in [.env.local](.env.local) to your Gemini API key
+4. Run the app:
    `npm run dev`
