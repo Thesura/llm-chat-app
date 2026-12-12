@@ -14,6 +14,6 @@ LLM studio connected to Gemini api. create your own personas (or use the pre cre
 1. Install dependencies:
    `npm install`
 2.   Install [PostgreSQL](https://www.postgresql.org/download/) and make sure its up and running.
-3. Set the `GEMINI_API_KEY` and `PG*` PostgreSQL related secrets as required in [.env.local](.env.local) to your Gemini API key
+3. Set the `GEMINI_API_KEY` and `PG*` PostgreSQL related secrets as required in [.env.local](.env.local) to your Gemini API key. Follow the example in [.env.example](.env.example)
 4. Run the app:
    `npm run dev`
